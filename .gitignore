@@ -1,0 +1,12 @@
+node_modules/
+.pnp
+.next/
+out/
+build/
+dist/
+.env.local
+.env
+.DS_Store
+*.log
+.vscode/
+.idea/
